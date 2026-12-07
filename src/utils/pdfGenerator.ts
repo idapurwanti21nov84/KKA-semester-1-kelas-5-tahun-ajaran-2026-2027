@@ -32,7 +32,9 @@ async function loadImageForPdf(
   return new Promise((resolve) => {
     try {
       const img = new Image();
-      img.crossOrigin = 'anonymous';
+      if (!url.startsWith('data:')) {
+        img.crossOrigin = 'anonymous';
+      }
       img.onload = () => {
         try {
           const canvas = document.createElement('canvas');
@@ -45,8 +47,8 @@ async function loadImageForPdf(
           }
           ctx.fillStyle = '#ffffff';
           ctx.fillRect(0, 0, canvas.width, canvas.height);
-          ctx.drawImage(img, 0, 0);
-          const dataUrl = canvas.toDataURL('image/jpeg', 0.85);
+          ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+          const dataUrl = canvas.toDataURL('image/jpeg', 0.88);
           resolve({ dataUrl, width: canvas.width, height: canvas.height });
         } catch {
           resolve(null);
@@ -174,7 +176,7 @@ export function downloadStudentResultPDF(result: ExamResult): void {
   y += 8;
 
   // Baris-baris tabel
-  const totalQuestionsCount = (result.benar || 0) + (result.salah || 0) > 0 ? (result.benar || 0) + (result.salah || 0) : 30;
+  const totalQuestionsCount = (result.benar || 0) + (result.salah || 0) > 0 ? (result.benar || 0) + (result.salah || 0) : 25;
   const integrityStatus = result.submissionReason === 'violation_limit'
     ? 'Dihentikan Otomatis (3x Pelanggaran Pindah Tab)'
     : result.violationsCount && result.violationsCount > 0
@@ -841,16 +843,14 @@ export function downloadKisiKisiPDF(questions: Question[]): void {
   const l2Count = stats.levelDistribution.find((l) => l.level === 'L2')?.count || 0;
   const l3Count = stats.levelDistribution.find((l) => l.level === 'L3')?.count || 0;
 
-  const pgCount = stats.typeDistribution.find((t) => t.type === 'pg')?.count || 0;
-  const pgkCount = stats.typeDistribution.find((t) => t.type === 'pgk')?.count || 0;
-  const catCount = stats.typeDistribution.find((t) => t.type === 'pgk_kategori')?.count || 0;
+  const typeSummary = stats.typeDistribution.map((t) => `${t.label}=${t.count}`).join(', ');
 
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(7.5);
   doc.setTextColor(51, 65, 85);
 
   const summaryText =
-    `Total: ${stats.total} Butir Soal  |  Level Kognitif: L1 (Pemahaman)=${l1Count}, L2 (Aplikasi)=${l2Count}, L3 (Penalaran HOTS)=${l3Count}  |  Bentuk Soal: Pilihan Ganda (PG)=${pgCount}, PG Kompleks (PGK)=${pgkCount}, Benar/Salah (PGK Kategori)=${catCount}`;
+    `Total: ${stats.total} Butir Soal  |  Level Kognitif: L1 (Pemahaman)=${l1Count}, L2 (Aplikasi)=${l2Count}, L3 (Penalaran HOTS)=${l3Count}  |  Bentuk Soal: ${typeSummary}`;
   doc.text(summaryText, pageWidth / 2, y + 6.2, { align: 'center' });
 
   y += 13;

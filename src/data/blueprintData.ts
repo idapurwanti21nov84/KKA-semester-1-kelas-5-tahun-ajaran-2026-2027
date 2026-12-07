@@ -3,6 +3,7 @@ import { Question, QuestionBlueprint, CognitiveLevel, Difficulty } from '../type
 /**
  * Data Acuan Matriks Kisi-Kisi Penulisan Soal Tes Sumatif
  * Kurikulum Merdeka - Fase C (Kelas 5) Mata Pelajaran KKA
+ * Format: 25 Soal Pilihan Ganda (PG) Bergambar / Diagram Visual
  * SDN 2 Cupel
  */
 
@@ -14,7 +15,7 @@ export interface BlueprintDefinition {
   bobotSkor: number;
 }
 
-// Peta acuan default 30 butir soal Kurikulum Merdeka KKA Kelas 5
+// Peta acuan default 25 butir soal Pilihan Ganda KKA Kelas 5
 export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
   // --- LINGKUP MATERI 1: BERPIKIR KOMPUTASIONAL (No. 1 - 8) ---
   1: {
@@ -22,7 +23,7 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     tujuanPembelajaran:
       'Peserta didik dapat memahami pengertian dan manfaat berpikir komputasional dalam memecahkan masalah secara terstruktur.',
     indikatorSoal:
-      'Disajikan pengertian dasar berpikir komputasional, peserta didik dapat menentukan manfaat utamanya bagi siswa dalam menyelesaikan masalah.',
+      'Disajikan diagram 4 pilar berpikir komputasional, peserta didik dapat menentukan manfaat utamanya bagi siswa dalam menyelesaikan masalah.',
     levelKognitif: 'L1',
     bobotSkor: 1,
   },
@@ -40,7 +41,7 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     tujuanPembelajaran:
       'Peserta didik dapat mengenali pola berulang (pattern recognition) untuk memprediksi urutan berikutnya.',
     indikatorSoal:
-      'Disajikan urutan pola warna manik-manik yang berulang secara teratur, peserta didik dapat menentukan dua warna berikutnya secara tepat.',
+      'Disajikan diagram urutan pola warna manik-manik gelang yang berulang secara teratur, peserta didik dapat menentukan dua warna berikutnya secara tepat.',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
@@ -49,7 +50,7 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     tujuanPembelajaran:
       'Peserta didik dapat menerapkan konsep abstraksi dengan menyaring informasi penting dan mengabaikan detail tidak relevan.',
     indikatorSoal:
-      'Disajikan studi kasus membaca peta rute dari rumah ke sekolah, peserta didik dapat mengidentifikasi penerapan pilar abstraksi.',
+      'Disajikan ilustrasi peta rute dari rumah ke sekolah yang memudarkan detail tidak perlu, peserta didik dapat mengidentifikasi penerapan pilar abstraksi.',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
@@ -67,7 +68,7 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     tujuanPembelajaran:
       'Peserta didik dapat menyusun urutan algoritma kegiatan sehari-hari secara logis dan runtut.',
     indikatorSoal:
-      'Disajikan empat langkah acak membuat teh manis hangat, peserta didik dapat mengurutkan langkah algoritma secara tepat.',
+      'Disajikan gambar tahapan membuat teh manis hangat dan empat langkah acak, peserta didik dapat mengurutkan langkah algoritma secara tepat.',
     levelKognitif: 'L1',
     bobotSkor: 1,
   },
@@ -76,7 +77,7 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     tujuanPembelajaran:
       'Peserta didik dapat menganalisis pola berulang jadwal siklis untuk menentukan hasil pada periode tertentu.',
     indikatorSoal:
-      'Disajikan jadwal piket 4 kelompok secara bergantian dari Senin hingga Sabtu, peserta didik dapat menentukan kelompok yang bertugas pada hari tertentu di minggu kedua.',
+      'Disajikan diagram jadwal piket 4 kelompok secara bergantian dari Senin hingga Sabtu, peserta didik dapat menentukan kelompok yang bertugas pada hari Selasa minggu kedua.',
     levelKognitif: 'L3',
     bobotSkor: 1,
   },
@@ -85,7 +86,7 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     tujuanPembelajaran:
       'Peserta didik dapat memadukan strategi dekomposisi dan algoritma dalam merencanakan kegiatan kelompok.',
     indikatorSoal:
-      'Disajikan kasus pembagian panitia pentas seni kelas dan penyusunan langkah kerjanya, peserta didik dapat menganalisis dua pilar berpikir komputasional yang digunakan.',
+      'Disajikan bagan pembagian panitia pentas seni kelas dan penyusunan langkah kerjanya, peserta didik dapat menganalisis dua pilar berpikir komputasional yang digunakan.',
     levelKognitif: 'L3',
     bobotSkor: 1,
   },
@@ -96,7 +97,7 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     tujuanPembelajaran:
       'Peserta didik dapat memahami pengertian dasar koding (pemrograman) sebagai instruksi yang dipahami komputer.',
     indikatorSoal:
-      'Disajikan deskripsi kegiatan menyusun serangkaian perintah untuk membuat animasi atau gim, peserta didik dapat mengidentifikasi istilah koding.',
+      'Disajikan diagram alur susunan blok perintah menjadi animasi atau gim, peserta didik dapat mengidentifikasi istilah koding.',
     levelKognitif: 'L1',
     bobotSkor: 1,
   },
@@ -114,7 +115,7 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     tujuanPembelajaran:
       'Peserta didik dapat mengenal fungsi blok pemicu (Events) untuk memulai eksekusi program visual.',
     indikatorSoal:
-      'Disajikan penjelasan blok "Ketika bendera hijau diklik" pada Scratch, peserta didik dapat menentukan fungsinya sebagai pemicu jalannya program.',
+      'Disajikan diagram posisi blok "Ketika bendera hijau diklik" pada Scratch, peserta didik dapat menentukan fungsinya sebagai pemicu jalannya program.',
     levelKognitif: 'L1',
     bobotSkor: 1,
   },
@@ -123,7 +124,7 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     tujuanPembelajaran:
       'Peserta didik dapat menerapkan konsep urutan perintah (sequence) dan memprediksi keluaran susunan blok kode.',
     indikatorSoal:
-      'Disajikan kasus tertukarnya posisi blok "Katakan Halo" sebelum blok "Gerak 50 langkah", peserta didik dapat memprediksi urutan aksi karakter.',
+      'Disajikan diagram urutan blok "Katakan Halo" di atas blok "Gerak 50 langkah", peserta didik dapat memprediksi urutan aksi karakter.',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
@@ -141,7 +142,7 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     tujuanPembelajaran:
       'Peserta didik dapat menganalisis dan memperbaiki kesalahan (debugging) pada susunan blok kode program.',
     indikatorSoal:
-      'Disajikan kasus karakter katak gagal melompat saat tombol spasi ditekan karena salah memilih pemicu, peserta didik dapat menentukan istilah perbaikan kode (debugging).',
+      'Disajikan ilustrasi pemeriksaan bug pada gim katak di Scratch dengan kaca pembesar, peserta didik dapat menentukan istilah perbaikan kode (debugging).',
     levelKognitif: 'L3',
     bobotSkor: 1,
   },
@@ -150,7 +151,7 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     tujuanPembelajaran:
       'Peserta didik dapat membedakan perangkat keras masukan (input hardware) dan perangkat lunak dalam praktik koding.',
     indikatorSoal:
-      'Disajikan aktivitas menyusun blok Scratch menggunakan mouse dan keyboard, peserta didik dapat mengelompokkan peran perangkat masukan komputer.',
+      'Disajikan diagram perangkat masukan dan keluaran komputer saat menyusun blok Scratch, peserta didik dapat mengelompokkan peran mouse dan keyboard sebagai input hardware.',
     levelKognitif: 'L1',
     bobotSkor: 1,
   },
@@ -159,7 +160,7 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     tujuanPembelajaran:
       'Peserta didik dapat merancang susunan blok perulangan dan sudut belok yang efisien untuk membentuk bangun datar.',
     indikatorSoal:
-      'Disajikan tujuan menggambar lintasan segitiga sama sisi, peserta didik dapat menentukan kombinasi jumlah pengulangan dan besar sudut putar yang tepat.',
+      'Disajikan diagram lintasan segitiga sama sisi bersudut belok luar 120 derajat dan blok REPEAT, peserta didik dapat menentukan kombinasi jumlah pengulangan dan besar sudut putar yang tepat.',
     levelKognitif: 'L3',
     bobotSkor: 1,
   },
@@ -170,7 +171,7 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     tujuanPembelajaran:
       'Peserta didik dapat memahami pengertian dasar Kecerdasan Artifisial (KA/AI) dan ciri utamanya dibanding mesin biasa.',
     indikatorSoal:
-      'Disajikan pengertian dasar AI, peserta didik dapat menentukan kemampuan utama AI dalam belajar mengenali pola dari data.',
+      'Disajikan diagram perbandingan mesin biasa dengan Kecerdasan Artifisial (AI), peserta didik dapat menentukan kemampuan utama AI dalam belajar mengenali pola dari data.',
     levelKognitif: 'L1',
     bobotSkor: 1,
   },
@@ -188,7 +189,7 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     tujuanPembelajaran:
       'Peserta didik dapat mengidentifikasi contoh penerapan teknologi AI yang ditemukan dalam kehidupan sehari-hari.',
     indikatorSoal:
-      'Disajikan empat contoh alat dan fitur teknologi, peserta didik dapat membedakan mana yang bukan merupakan penerapan AI.',
+      'Disajikan ilustrasi 4 contoh pemanfaatan AI sehari-hari, peserta didik dapat membedakan benda manual yang bukan merupakan penerapan AI.',
     levelKognitif: 'L1',
     bobotSkor: 1,
   },
@@ -197,7 +198,7 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     tujuanPembelajaran:
       'Peserta didik dapat membedakan perangkat otomatis berbasis aturan tetap (timer) dengan sistem cerdas berbasis AI.',
     indikatorSoal:
-      'Disajikan perbandingan lampu teras bertimer dan kamera pintar pengenal objek, peserta didik dapat menganalisis perbedaan cara kerja keduanya.',
+      'Disajikan diagram perbandingan lampu teras bertimer dan kamera pintar pengenal objek, peserta didik dapat menganalisis perbedaan cara kerja keduanya.',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
@@ -206,7 +207,7 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     tujuanPembelajaran:
       'Peserta didik dapat menganalisis pengaruh keberagaman dan kualitas data latih terhadap ketepatan prediksi AI.',
     indikatorSoal:
-      'Disajikan kasus AI pemilah sampah yang hanya dilatih foto botol bening, peserta didik dapat memprediksi kendala akurasi pada jenis plastik lain.',
+      'Disajikan diagram kasus AI pemilah sampah yang hanya dilatih foto botol bening, peserta didik dapat memprediksi kendala akurasi pada jenis plastik lain.',
     levelKognitif: 'L3',
     bobotSkor: 1,
   },
@@ -215,7 +216,7 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     tujuanPembelajaran:
       'Peserta didik dapat menerapkan prinsip kejujuran akademik saat memanfaatkan bantuan AI dalam tugas sekolah.',
     indikatorSoal:
-      'Disajikan kasus siswa menyalin seluruh cerita buatan AI dan mengakuinya sebagai karya sendiri, peserta didik dapat menilai pelanggaran etika yang terjadi.',
+      'Disajikan diagram perbandingan sikap salah (plagiarisme) dan sikap jujur dalam memakai AI, peserta didik dapat menilai pelanggaran etika yang terjadi.',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
@@ -224,7 +225,7 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     tujuanPembelajaran:
       'Peserta didik dapat bersikap kritis dengan memverifikasi kebenaran informasi yang dihasilkan oleh AI.',
     indikatorSoal:
-      'Disajikan kasus chatbot AI memberikan jawaban sejarah dengan tahun keliru, peserta didik dapat menentukan langkah cek fakta yang tepat.',
+      'Disajikan ilustrasi siswa melakukan cek fakta jawaban chatbot AI dengan buku pelajaran dan guru, peserta didik dapat menentukan langkah verifikasi yang tepat.',
     levelKognitif: 'L3',
     bobotSkor: 1,
   },
@@ -242,57 +243,8 @@ export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
     tujuanPembelajaran:
       'Peserta didik dapat menerapkan etika empati, kesopanan, dan penghormatan hak/izin saat menggunakan AI pembuat konten.',
     indikatorSoal:
-      'Disajikan konteks penggunaan aplikasi AI pengubah foto wajah dan suara, peserta didik dapat memilih aturan etika yang wajib dipatuhi.',
+      'Disajikan poster aturan etika penggunaan aplikasi AI pengubah foto wajah dan suara, peserta didik dapat memilih aturan etika yang wajib dipatuhi.',
     levelKognitif: 'L2',
-    bobotSkor: 1,
-  },
-
-  // --- PILIHAN GANDA KOMPLEKS (No. 26 - 28, masing-masing 3 opsi) ---
-  26: {
-    elemen: 'Berpikir Komputasional',
-    tujuanPembelajaran:
-      'Peserta didik dapat memilih penerapan nyata pilar dekomposisi dan algoritma dalam kerja kelompok.',
-    indikatorSoal:
-      'Disajikan kasus gotong royong kebersihan kelas serta 3 opsi tindakan, peserta didik dapat memilih 2 tindakan yang menerapkan pilar berpikir komputasional.',
-    levelKognitif: 'L2',
-    bobotSkor: 1,
-  },
-  27: {
-    elemen: 'Dasar Koding dan Teknologi',
-    tujuanPembelajaran:
-      'Peserta didik dapat mengevaluasi fungsi dan keunggulan pemrograman blok visual (Scratch/Blockly) bagi pemula.',
-    indikatorSoal:
-      'Disajikan konteks pembuatan animasi interaktif dan 3 pernyataan, peserta didik dapat memilih 2 manfaat blok visual dan perulangan yang benar.',
-    levelKognitif: 'L2',
-    bobotSkor: 1,
-  },
-  28: {
-    elemen: 'Pengenalan KA (AI) dan Etika',
-    tujuanPembelajaran:
-      'Peserta didik dapat menentukan sikap belajar yang aman, kritis, dan etis dalam memanfaatkan asisten AI.',
-    indikatorSoal:
-      'Disajikan 3 pilihan perilaku pelajar saat menggunakan AI di rumah, peserta didik dapat memilih 2 sikap yang sesuai dengan etika dan keamanan digital.',
-    levelKognitif: 'L3',
-    bobotSkor: 1,
-  },
-
-  // --- PILIHAN GANDA KOMPLEKS KATEGORI (No. 29 - 30, masing-masing 2 pernyataan B/S) ---
-  29: {
-    elemen: 'Berpikir Komputasional',
-    tujuanPembelajaran:
-      'Peserta didik dapat mengevaluasi kebenaran konsep urutan algoritma dan teknik abstraksi.',
-    indikatorSoal:
-      'Disajikan 2 deskripsi pernyataan mengenai urutan algoritma dan tujuan abstraksi, peserta didik dapat menentukan nilai kebenaran (Benar/Salah) masing-masing pernyataan.',
-    levelKognitif: 'L2',
-    bobotSkor: 1,
-  },
-  30: {
-    elemen: 'Dasar Koding dan Teknologi',
-    tujuanPembelajaran:
-      'Peserta didik dapat memverifikasi pemahaman tentang blok percabangan kondisi dan istilah debugging.',
-    indikatorSoal:
-      'Disajikan 2 deskripsi pernyataan mengenai blok If-Then pada Scratch dan proses perbaikan bug, peserta didik dapat menentukan kebenaran (Benar/Salah) masing-masing pernyataan.',
-    levelKognitif: 'L3',
     bobotSkor: 1,
   },
 };
@@ -371,7 +323,7 @@ export function getQuestionBlueprint(q: Question, index: number): QuestionBluepr
     q.indikatorSoal ||
     (def
       ? def.indikatorSoal
-      : `Disajikan stimulus masalah tentang ${q.topic}, peserta didik dapat menentukan jawaban yang tepat.`);
+      : `Disajikan stimulus visual tentang ${q.topic}, peserta didik dapat menentukan jawaban yang tepat.`);
 
   const bobotSkor = q.bobot || (def ? def.bobotSkor : 1);
 
@@ -484,7 +436,7 @@ export function getBlueprintStatistics(questions: Question[]) {
     },
   ];
 
-  const typeDistribution = [
+  const allTypes = [
     {
       type: 'pg',
       label: 'Pilihan Ganda (PG)',
@@ -504,6 +456,9 @@ export function getBlueprintStatistics(questions: Question[]) {
       percentage: total > 0 ? Math.round((typeCountMap.pgk_kategori / total) * 100) : 0,
     },
   ];
+
+  const activeTypes = allTypes.filter((t) => t.count > 0);
+  const typeDistribution = activeTypes.length > 0 ? activeTypes : [allTypes[0]];
 
   return {
     total,

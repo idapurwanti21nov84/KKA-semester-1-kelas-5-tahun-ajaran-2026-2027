@@ -15,7 +15,7 @@ import { Stage3Result } from './components/Stage3Result';
 import { Stage4TeacherPanel } from './components/Stage4TeacherPanel';
 import { TeacherAuthModal } from './components/TeacherAuthModal';
 
-const STORAGE_QUESTIONS_KEY = 'sdn2_cupel_kka_kls5_questions_v1';
+const STORAGE_QUESTIONS_KEY = 'sdn2_cupel_kka_kls5_pg25_v2';
 const STORAGE_ALLOW_REVIEW_KEY = 'sd3_loloan_timur_allow_review';
 const STORAGE_STRICT_SECURITY_KEY = 'sd3_strict_exam_mode';
 
@@ -36,7 +36,7 @@ export default function App() {
       const saved = localStorage.getItem(STORAGE_QUESTIONS_KEY);
       if (saved) {
         const parsed = JSON.parse(saved);
-        // Pastikan jumlah dan struktur sesuai dengan distribusi soal terbaru (30 soal: 25 PG, 3 PGK, 2 PGK Kategori)
+        // Pastikan jumlah dan struktur sesuai dengan distribusi soal terbaru (25 soal Pilihan Ganda bergambar)
         if (Array.isArray(parsed) && parsed.length === INITIAL_QUESTIONS.length) {
           return parsed;
         }
@@ -87,7 +87,7 @@ export default function App() {
     });
   };
 
-  // Reset soal ke 30 butir standar (25 PG, 3 PGK, 2 PGK Kategori)
+  // Reset soal ke 25 butir Pilihan Ganda standar KKA
   const handleResetDefaultQuestions = () => {
     setQuestions(INITIAL_QUESTIONS);
     try {

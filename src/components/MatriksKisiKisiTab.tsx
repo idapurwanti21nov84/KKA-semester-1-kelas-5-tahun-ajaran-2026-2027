@@ -255,7 +255,7 @@ export const MatriksKisiKisiTab: React.FC<MatriksKisiKisiTabProps> = ({ question
                 Bentuk Soal
               </span>
               <span className="text-xs font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full">
-                3 Tipe Soal
+                {stats.typeDistribution.length} Tipe Soal
               </span>
             </div>
             <div className="space-y-2.5">
@@ -339,9 +339,11 @@ export const MatriksKisiKisiTab: React.FC<MatriksKisiKisiTabProps> = ({ question
               className="px-3 py-2 text-xs font-semibold bg-slate-50 border border-slate-200 rounded-xl text-slate-700 cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-600/30"
             >
               <option value="Semua">Semua Bentuk</option>
-              <option value="pg">Pilihan Ganda (PG)</option>
-              <option value="pgk">PG Kompleks (PGK)</option>
-              <option value="pgk_kategori">Benar / Salah (PGK Kategori)</option>
+              {stats.typeDistribution.map((t) => (
+                <option key={t.type} value={t.type}>
+                  {t.label}
+                </option>
+              ))}
             </select>
 
             {/* Filter Kesukaran */}

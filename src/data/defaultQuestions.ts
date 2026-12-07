@@ -1,14 +1,35 @@
 import { Question } from '../types';
 import imgDekomposisiRobot from '../assets/images/kka_dekomposisi_robot_1796189477955.jpg';
+import imgAbstraksiPeta from '../assets/images/kka_abstraksi_peta_1796608388036.jpg';
 import imgLabirinAlgoritma from '../assets/images/kka_labirin_algoritma_1796189478085.jpg';
+import imgAlgoritmaHarian from '../assets/images/kka_algoritma_harian_1796608388477.jpg';
 import imgBlokScratchLoop from '../assets/images/kka_blok_scratch_loop_1796189478390.jpg';
 import imgPercabanganKoding from '../assets/images/kka_percabangan_koding_1796189479379.jpg';
+import imgDebuggingKode from '../assets/images/kka_debugging_kode_1796608389277.jpg';
+import imgHardwareInputOutput from '../assets/images/kka_hardware_input_output_1796608390057.jpg';
 import imgAiDataLatih from '../assets/images/kka_ai_data_latih_1796189479773.jpg';
+import imgAiSehariHari from '../assets/images/kka_ai_sehari_hari_1796608390306.jpg';
+import imgVerifikasiAi from '../assets/images/kka_verifikasi_ai_1796608391030.jpg';
 import imgEtikaAiAman from '../assets/images/kka_etika_ai_aman_1796189480315.jpg';
+import {
+  svgKonsepBerpikirKomputasional,
+  svgPolaManik,
+  svgPolaJadwalPiket,
+  svgStrategiPentasSeni,
+  svgPengenalanKoding,
+  svgBlokEvents,
+  svgUrutanSequence,
+  svgSegitigaLoop,
+  svgKonsepAI,
+  svgTimerVsAI,
+  svgKualitasDataLatih,
+  svgKejujuranAI,
+  svgEtikaIzinAI,
+} from '../utils/kkaDiagrams';
 
 export const INITIAL_QUESTIONS: Question[] = [
   // =========================================================================
-  // PILIHAN GANDA (25 SOAL: No. 1 - 25)
+  // 25 SOAL PILIHAN GANDA KKA KELAS 5 (SELURUH SOAL DILENGKAPI GAMBAR/DIAGRAM)
   // =========================================================================
 
   // --- LINGKUP MATERI 1: BERPIKIR KOMPUTASIONAL (No. 1 - 8) ---
@@ -17,7 +38,9 @@ export const INITIAL_QUESTIONS: Question[] = [
     type: 'pg',
     topic: 'Berpikir Komputasional (Konsep Dasar)',
     difficulty: 'Mudah',
-    text: 'Berpikir komputasional adalah cara berpikir untuk memecahkan masalah secara terstruktur, logis, dan sistematis seperti cara kerja komputer. Manfaat utama menerapkan berpikir komputasional bagi siswa adalah...',
+    imageUrl: svgKonsepBerpikirKomputasional,
+    imageCaption: 'Gambar 1. Diagram 4 pilar utama dalam Berpikir Komputasional beserta hasil penerapannya.',
+    text: 'Perhatikan diagram 4 pilar berpikir komputasional di atas! Berpikir komputasional adalah cara berpikir untuk memecahkan masalah secara terstruktur, logis, dan sistematis seperti cara kerja komputer. Berdasarkan diagram tersebut, manfaat utama menerapkan berpikir komputasional bagi siswa adalah...',
     options: [
       { id: 'A', text: 'Mengharuskan siswa menghafal semua komponen listrik komputer' },
       { id: 'B', text: 'Membantu menyelesaikan masalah rumit menjadi lebih mudah, runtut, dan efisien' },
@@ -26,7 +49,7 @@ export const INITIAL_QUESTIONS: Question[] = [
     ],
     correctAnswer: 'B',
     explanation:
-      'Berpikir komputasional melatih kita menguraikan persoalan yang rumit, mencari pola, menyaring hal penting, dan menyusun langkah solusi yang runtut serta efisien—baik menggunakan komputer maupun dalam kegiatan sehari-hari.',
+      'Berpikir komputasional (melalui dekomposisi, pengenalan pola, abstraksi, dan algoritma) melatih kita menguraikan persoalan rumit dan menyusun langkah solusi yang runtut serta efisien.',
   },
   {
     id: 2,
@@ -34,7 +57,7 @@ export const INITIAL_QUESTIONS: Question[] = [
     topic: 'Berpikir Komputasional (Dekomposisi)',
     difficulty: 'Mudah',
     imageUrl: imgDekomposisiRobot,
-    imageCaption: 'Gambar 1. Pemecahan masalah merakit satu robot mainan utuh menjadi bagian kepala, badan, dan roda.',
+    imageCaption: 'Gambar 2. Pemecahan masalah merakit satu robot mainan utuh menjadi bagian kepala, badan, dan roda.',
     text: 'Perhatikan gambar di atas! Saat ingin membuat sebuah robot mainan yang utuh, tugas besar tersebut dipecah menjadi tiga bagian kecil yang lebih mudah dikerjakan: merakit kepala robot, badan robot, dan roda robot. Dalam berpikir komputasional, proses memecah masalah besar menjadi bagian-bagian kecil disebut...',
     options: [
       { id: 'A', text: 'Dekomposisi' },
@@ -51,7 +74,9 @@ export const INITIAL_QUESTIONS: Question[] = [
     type: 'pg',
     topic: 'Berpikir Komputasional (Pengenalan Pola)',
     difficulty: 'Sedang',
-    text: 'Santi menyusun manik-manik gelang dengan urutan warna: Merah, Kuning, Biru, Merah, Kuning, Biru, Merah, ... Jika Santi menggunakan kemampuan pengenalan pola, maka dua warna manik-manik berikutnya yang harus dipasang adalah...',
+    imageUrl: svgPolaManik,
+    imageCaption: 'Gambar 3. Diagram urutan pola warna manik-manik gelang (Merah, Kuning, Biru) yang berulang.',
+    text: 'Amati diagram pola susunan manik-manik gelang Santi pada gambar di atas! Urutan warnanya berulang secara teratur dari kiri ke kanan: Merah, Kuning, Biru, Merah, Kuning, Biru, Merah, ... Jika Santi menggunakan kemampuan pengenalan pola, maka dua warna manik-manik pada urutan ke-8 dan ke-9 (tanda tanya) adalah...',
     options: [
       { id: 'A', text: 'Merah lalu Kuning' },
       { id: 'B', text: 'Biru lalu Merah' },
@@ -60,14 +85,16 @@ export const INITIAL_QUESTIONS: Question[] = [
     ],
     correctAnswer: 'C',
     explanation:
-      'Pola yang berulang terdiri dari tiga warna berurutan: (Merah, Kuning, Biru). Setelah Merah pada urutan ketujuh, dua warna berikutnya mengikuti pola adalah Kuning dan Biru.',
+      'Pola yang berulang terdiri dari tiga warna berurutan: (Merah, Kuning, Biru). Setelah Merah pada urutan ke-7, dua warna berikutnya mengikuti pola adalah Kuning (ke-8) dan Biru (ke-9).',
   },
   {
     id: 4,
     type: 'pg',
     topic: 'Berpikir Komputasional (Abstraksi)',
     difficulty: 'Sedang',
-    text: 'Raka ingin pergi dari rumah ke sekolah menggunakan rute tercepat. Saat melihat peta, ia hanya memperhatikan nama jalan, persimpangan, dan rambu lalu lintas, serta mengabaikan warna cat rumah warga atau jenis pohon di tepi jalan. Langkah Raka menyaring informasi yang penting dan mengabaikan detail yang tidak diperlukan disebut...',
+    imageUrl: imgAbstraksiPeta,
+    imageCaption: 'Gambar 4. Peta rute dari Rumah ke Sekolah yang menyoroti jalur utama dan memudarkan detail yang tidak diperlukan.',
+    text: 'Perhatikan ilustrasi peta rute dari Rumah menuju Sekolah di atas! Raka hanya memperhatikan jalur utama, nama jalan, dan persimpangan yang dilalui, sementara detail yang tidak perlu seperti warna cat rumah atau jenis pohon diabaikan. Langkah Raka menyaring informasi yang penting dan mengabaikan detail yang tidak diperlukan disebut...',
     options: [
       { id: 'A', text: 'Dekomposisi' },
       { id: 'B', text: 'Abstraksi' },
@@ -84,7 +111,7 @@ export const INITIAL_QUESTIONS: Question[] = [
     topic: 'Berpikir Komputasional (Algoritma)',
     difficulty: 'Sedang',
     imageUrl: imgLabirinAlgoritma,
-    imageCaption: 'Gambar 2. Peta grid labirin dengan panah langkah robot dari titik Start menuju Finish menghindari kotak rintangan.',
+    imageCaption: 'Gambar 5. Peta grid labirin dengan panah langkah robot dari titik Start menuju Finish menghindari kotak rintangan.',
     text: 'Amati gambar lintasan labirin di atas! Robot biru bergerak mengikuti tanda panah hijau langkah demi langkah dari kotak START menuju bendera FINISH sambil menghindari balok rintangan berwarna oranye. Kumpulan urutan langkah yang jelas dan teratur untuk mencapai tujuan tersebut dinamakan...',
     options: [
       { id: 'A', text: 'Perangkat keras' },
@@ -101,7 +128,9 @@ export const INITIAL_QUESTIONS: Question[] = [
     type: 'pg',
     topic: 'Berpikir Komputasional (Algoritma Sehari-hari)',
     difficulty: 'Mudah',
-    text: 'Perhatikan langkah-langkah acak berikut saat membuat teh manis hangat:\n(1) Aduk hingga gula larut.\n(2) Siapkan gelas, teh celup, dan gula.\n(3) Tuangkan air panas ke dalam gelas.\n(4) Celupkan kantong teh dan masukkan gula.\nUrutan algoritma yang paling logis dan benar adalah...',
+    imageUrl: imgAlgoritmaHarian,
+    imageCaption: 'Gambar 6. Ilustrasi tahapan logis membuat segelas teh manis hangat dari awal hingga siap diminum.',
+    text: 'Amati ilustrasi proses membuat teh manis hangat di atas, lalu urutkan langkah-langkah acak berikut:\n(1) Aduk hingga gula larut.\n(2) Siapkan gelas, teh celup, dan gula.\n(3) Tuangkan air panas ke dalam gelas.\n(4) Celupkan kantong teh dan masukkan gula.\nUrutan algoritma yang paling logis dan sesuai dengan gambar adalah...',
     options: [
       { id: 'A', text: '(2) - (3) - (4) - (1)' },
       { id: 'B', text: '(1) - (2) - (3) - (4)' },
@@ -110,14 +139,16 @@ export const INITIAL_QUESTIONS: Question[] = [
     ],
     correctAnswer: 'A',
     explanation:
-      'Algoritma harus berurutan secara masuk akal: siapkan alat dan bahan (2), tuangkan air panas (3), celupkan teh dan masukkan gula (4), lalu aduk hingga larut (1).',
+      'Algoritma harus berurutan secara masuk akal sesuai gambar: siapkan alat dan bahan (2), tuangkan air panas (3), celupkan teh dan masukkan gula (4), lalu aduk hingga larut (1).',
   },
   {
     id: 7,
     type: 'pg',
     topic: 'Berpikir Komputasional (Analisis Pola & Efisiensi)',
     difficulty: 'Sukar',
-    text: 'Di kelas 5 terdapat 4 kelompok piket yang bertugas secara bergantian setiap hari sekolah (Senin–Sabtu): Kelompok A, B, C, D, lalu kembali ke A, B, dan seterusnya. Jika pada hari Senin minggu pertama Kelompok A yang bertugas, kelompok manakah yang bertugas pada hari Selasa minggu kedua?',
+    imageUrl: svgPolaJadwalPiket,
+    imageCaption: 'Gambar 7. Diagram jadwal piket siklis Kelompok A, B, C, dan D pada Minggu ke-1 dan Minggu ke-2.',
+    text: 'Perhatikan diagram jadwal piket bergantian di atas! Empat kelompok piket bertugas secara berurutan setiap hari sekolah (Senin–Sabtu): Kelompok A, B, C, D, lalu kembali ke A, B, dan seterusnya. Berdasarkan pola pada diagram, kelompok manakah yang bertugas pada hari Selasa Minggu Kedua?',
     options: [
       { id: 'A', text: 'Kelompok A' },
       { id: 'B', text: 'Kelompok B' },
@@ -126,14 +157,16 @@ export const INITIAL_QUESTIONS: Question[] = [
     ],
     correctAnswer: 'D',
     explanation:
-      'Minggu pertama (6 hari sekolah): Senin=A, Selasa=B, Rabu=C, Kamis=D, Jumat=A, Sabtu=B. Masuk minggu kedua: Senin=C, maka Selasa bertugas adalah Kelompok D.',
+      'Pada Minggu Pertama (6 hari sekolah): Senin=A, Selasa=B, Rabu=C, Kamis=D, Jumat=A, Sabtu=B. Memasuki Minggu Kedua: Senin=C, sehingga Selasa bertugas adalah Kelompok D.',
   },
   {
     id: 8,
     type: 'pg',
     topic: 'Berpikir Komputasional (Dekomposisi & Strategi)',
     difficulty: 'Sukar',
-    text: 'Kelas 5 akan mengadakan acara Pentas Seni akhir semester. Agar persiapan berjalan lancar, ketua kelas membagi tugas menjadi: seksi dekorasi, seksi konsumsi, seksi acara, dan seksi kebersihan. Kemudian setiap seksi mencatat langkah kerja masing-masing. Strategi berpikir komputasional yang diterapkan ketua kelas menggabungkan dua pilar, yaitu...',
+    imageUrl: svgStrategiPentasSeni,
+    imageCaption: 'Gambar 8. Bagan pembagian tugas panitia Pentas Seni Kelas 5 beserta langkah kerja masing-masing seksi.',
+    text: 'Amati bagan rencana persiapan Pentas Seni Kelas 5 di atas! Ketua kelas memecah pekerjaan acara besar menjadi 4 seksi kecil (Dekorasi, Konsumsi, Acara, Kebersihan), kemudian setiap seksi menyusun langkah kerja 1-2-3 secara runtut. Strategi pada bagan tersebut memadukan dua pilar berpikir komputasional, yaitu...',
     options: [
       { id: 'A', text: 'Dekomposisi dan Algoritma' },
       { id: 'B', text: 'Abstraksi dan Perangkat Keras' },
@@ -142,7 +175,7 @@ export const INITIAL_QUESTIONS: Question[] = [
     ],
     correctAnswer: 'A',
     explanation:
-      'Membagi acara besar menjadi empat seksi tugas kecil adalah Dekomposisi. Menyusun daftar langkah kerja tiap seksi secara runtut merupakan penyusunan Algoritma.',
+      'Memecah acara besar menjadi 4 seksi tugas kecil adalah Dekomposisi, sedangkan menyusun langkah kerja 1-2-3 tiap seksi secara runtut adalah Algoritma.',
   },
 
   // --- LINGKUP MATERI 2: DASAR KODING DAN TEKNOLOGI (No. 9 - 16) ---
@@ -151,7 +184,9 @@ export const INITIAL_QUESTIONS: Question[] = [
     type: 'pg',
     topic: 'Dasar Koding dan Teknologi (Pengenalan Koding)',
     difficulty: 'Mudah',
-    text: 'Kegiatan menulis atau menyusun serangkaian perintah yang dapat dimengerti oleh komputer untuk membuat animasi, permainan, atau aplikasi sederhana disebut...',
+    imageUrl: svgPengenalanKoding,
+    imageCaption: 'Gambar 9. Diagram proses perubahan susunan blok perintah menjadi animasi dan gim pada layar komputer.',
+    text: 'Perhatikan gambar alur kerja di atas! Ketika blok-blok perintah disusun dengan rapi, komputer memprosesnya menjadi sebuah animasi atau gim yang berjalan di layar. Kegiatan menulis atau menyusun serangkaian perintah yang dapat dimengerti oleh komputer disebut...',
     options: [
       { id: 'A', text: 'Koding (Pemrograman)' },
       { id: 'B', text: 'Mencetak dokumen' },
@@ -168,8 +203,8 @@ export const INITIAL_QUESTIONS: Question[] = [
     topic: 'Dasar Koding (Blok Perulangan / Loop)',
     difficulty: 'Sedang',
     imageUrl: imgBlokScratchLoop,
-    imageCaption: 'Gambar 3. Susunan blok kode visual bergaya Scratch pada layar tablet dengan karakter kucing.',
-    text: 'Perhatikan susunan blok kode visual pada gambar di atas! Di dalam blok berwarna oranye bertuliskan "REPEAT 4" terdapat perintah gerak dan berbelok 90 derajat. Fungsi utama blok "REPEAT 4" dalam pemrograman blok visual adalah...',
+    imageCaption: 'Gambar 10. Susunan blok kode visual bergaya Scratch pada layar tablet dengan blok REPEAT 4 dan karakter kucing.',
+    text: 'Perhatikan susunan blok kode visual pada gambar di atas! Di dalam blok berwarna oranye bertuliskan "REPEAT 4" terdapat perintah gerak 10 langkah dan berbelok 90 derajat. Fungsi utama blok "REPEAT 4" dalam pemrograman blok visual adalah...',
     options: [
       { id: 'A', text: 'Menghentikan gerakan karakter kucing secara permanen' },
       { id: 'B', text: 'Mengulang perintah di dalamnya sebanyak 4 kali secara otomatis sehingga kode lebih ringkas' },
@@ -178,14 +213,16 @@ export const INITIAL_QUESTIONS: Question[] = [
     ],
     correctAnswer: 'B',
     explanation:
-      'Blok REPEAT (perulangan/loop) menjalankan blok-blok perintah yang berada di dalamnya secara berulang sesuai jumlah yang ditentukan (4 kali), sehingga pemrogram tidak perlu menyusun blok yang sama berkali-kali.',
+      'Blok REPEAT (perulangan/loop) menjalankan blok-blok perintah di dalamnya secara berulang sesuai jumlah yang ditentukan (4 kali), sehingga pemrogram tidak perlu menyusun blok yang sama berkali-kali.',
   },
   {
     id: 11,
     type: 'pg',
     topic: 'Dasar Koding (Blok Events / Pemicu)',
     difficulty: 'Mudah',
-    text: 'Pada aplikasi pemrograman blok visual seperti Scratch, programmer pemula biasanya memasang blok berwarna hijau/kuning bertuliskan "Ketika bendera hijau diklik" di bagian paling atas susunan kode. Fungsi blok tersebut adalah...',
+    imageUrl: svgBlokEvents,
+    imageCaption: 'Gambar 11. Diagram posisi blok Events "Ketika bendera hijau diklik" di bagian paling atas susunan kode Scratch.',
+    text: 'Amati diagram susunan blok pemrograman visual di atas! Blok kuning paling atas bertuliskan "Ketika bendera hijau diklik" termasuk kategori Events (Kejadian). Fungsi utama dari blok pemicu tersebut adalah...',
     options: [
       { id: 'A', text: 'Menyimpan file proyek ke dalam flashdisk' },
       { id: 'B', text: 'Menjadi pemicu (Events) agar program mulai berjalan saat tombol bendera diklik' },
@@ -201,7 +238,9 @@ export const INITIAL_QUESTIONS: Question[] = [
     type: 'pg',
     topic: 'Dasar Koding (Urutan Perintah / Sequence)',
     difficulty: 'Sedang',
-    text: 'Bima menyusun blok kode untuk menggerakkan karakter robot dari kiri ke kanan, lalu berkata "Halo!". Namun secara tidak sengaja Bima meletakkan blok "Katakan Halo! selama 2 detik" sebelum blok "Gerak 50 langkah". Apa yang akan terjadi saat program dijalankan?',
+    imageUrl: svgUrutanSequence,
+    imageCaption: 'Gambar 12. Diagram urutan eksekusi blok kode Bima yang dibaca komputer dari atas ke bawah (Sequence).',
+    text: 'Perhatikan susunan blok kode yang dipasang Bima pada gambar di atas! Komputer membaca perintah berurutan dari atas ke bawah: nomor (1) "Katakan Halo! selama 2 detik", lalu nomor (2) "Gerak 50 langkah". Apa yang akan terjadi saat program dijalankan?',
     options: [
       { id: 'A', text: 'Robot bergerak terlebih dahulu baru kemudian berkata "Halo!"' },
       { id: 'B', text: 'Komputer langsung menolak menjalankan program sama sekali' },
@@ -210,7 +249,7 @@ export const INITIAL_QUESTIONS: Question[] = [
     ],
     correctAnswer: 'C',
     explanation:
-      'Komputer mengeksekusi perintah secara berurutan (sequence) dari atas ke bawah sesuai susunan blok. Oleh karena itu, urutan blok yang diletakkan lebih atas akan dijalankan lebih dulu.',
+      'Komputer mengeksekusi perintah secara berurutan (sequence) dari atas ke bawah sesuai susunan blok. Oleh karena itu, blok yang berada di posisi lebih atas dijalankan lebih dulu.',
   },
   {
     id: 13,
@@ -218,7 +257,7 @@ export const INITIAL_QUESTIONS: Question[] = [
     topic: 'Dasar Koding (Percabangan Kondisi / If-Then-Else)',
     difficulty: 'Sedang',
     imageUrl: imgPercabanganKoding,
-    imageCaption: 'Gambar 4. Diagram blok logika kondisi cuaca cerah (SUNNY) dan hujan (RAINY).',
+    imageCaption: 'Gambar 13. Diagram blok logika kondisi cuaca cerah (SUNNY) dan hujan (RAINY).',
     text: 'Amati diagram blok kondisi pada gambar di atas! Blok logika memeriksa apakah cuaca hari ini cerah (SUNNY) atau hujan (RAINY) sebelum menentukan perlengkapan yang dipakai. Konsep pemrograman yang memungkinkan komputer memilih tindakan berbeda sesuai kondisi tertentu disebut...',
     options: [
       { id: 'A', text: 'Percabangan (Conditional / If-Else)' },
@@ -235,7 +274,9 @@ export const INITIAL_QUESTIONS: Question[] = [
     type: 'pg',
     topic: 'Dasar Koding (Debugging / Perbaikan Kesalahan)',
     difficulty: 'Sukar',
-    text: 'Dina membuat gim sederhana di Scratch agar karakter katak melompat setiap kali tombol spasi ditekan. Saat dicoba, katak justru tidak melompat ketika tombol spasi ditekan. Setelah diperiksa, Dina lupa mengganti pemicu dari "tombol panah atas" menjadi "tombol spasi". Proses mencari dan memperbaiki kesalahan kode tersebut dinamakan...',
+    imageUrl: imgDebuggingKode,
+    imageCaption: 'Gambar 14. Ilustrasi siswa memeriksa kesalahan kode (BUG!) pada proyek gim katak di Scratch menggunakan kaca pembesar.',
+    text: 'Perhatikan gambar di atas! Dina membuat gim di Scratch agar karakter katak melompat saat tombol spasi ditekan, tetapi muncul kesalahan (BUG!) karena pemicunya masih memakai tombol panah atas. Seperti tampak pada kaca pembesar di gambar, proses mencari dan memperbaiki kesalahan kode tersebut dinamakan...',
     options: [
       { id: 'A', text: 'Loading' },
       { id: 'B', text: 'Debugging' },
@@ -251,7 +292,9 @@ export const INITIAL_QUESTIONS: Question[] = [
     type: 'pg',
     topic: 'Teknologi Komputer (Perangkat Keras & Lunak)',
     difficulty: 'Mudah',
-    text: 'Saat siswa belajar menyusun blok koding di komputer sekolah, mereka menggunakan tetikus (mouse) dan papan ketik (keyboard) untuk menggeser blok kode pada aplikasi Scratch. Dalam sistem teknologi komputer, mouse dan keyboard termasuk jenis perangkat...',
+    imageUrl: imgHardwareInputOutput,
+    imageCaption: 'Gambar 15. Diagram alur perangkat masukan (Input Devices), pemrosesan, dan perangkat keluaran (Output Devices) pada komputer.',
+    text: 'Perhatikan diagram perangkat keras komputer pada gambar di atas! Saat siswa menyusun blok koding di aplikasi Scratch, mereka menggunakan tetikus (mouse) dan papan ketik (keyboard) di sebelah kiri untuk memberikan perintah ke komputer. Mouse dan keyboard termasuk jenis perangkat...',
     options: [
       { id: 'A', text: 'Perangkat lunak (Software) pengolah angka' },
       { id: 'B', text: 'Perangkat keras masukan (Input Hardware)' },
@@ -260,14 +303,16 @@ export const INITIAL_QUESTIONS: Question[] = [
     ],
     correctAnswer: 'B',
     explanation:
-      'Mouse dan keyboard adalah perangkat keras (hardware) masukan (input) yang digunakan pengguna untuk mengirimkan perintah atau data ke dalam komputer, sedangkan Scratch adalah perangkat lunaknya (software).',
+      'Seperti terlihat di sisi kiri diagram, mouse dan keyboard adalah perangkat keras masukan (Input Devices) yang berfungsi mengirimkan perintah atau data ke dalam komputer, sedangkan monitor, speaker, dan printer adalah perangkat keluaran (Output).',
   },
   {
     id: 16,
     type: 'pg',
     topic: 'Dasar Koding (Analisis Blok & Efisiensi)',
     difficulty: 'Sukar',
-    text: 'Seorang siswa ingin membuat karakter kura-kura menggambar lintasan berbentuk segitiga sama sisi (3 sisi sama panjang dan 3 sudut belok sama besar 120 derajat). Jika ia menggunakan blok perulangan REPEAT pada pemrograman blok visual, susunan perintah paling efisien di dalam blok REPEAT tersebut adalah...',
+    imageUrl: svgSegitigaLoop,
+    imageCaption: 'Gambar 16. Diagram lintasan segitiga sama sisi dengan sudut belok luar 120 derajat dan blok REPEAT.',
+    text: 'Amati diagram gambar segitiga sama sisi dan blok REPEAT di sebelah kanannya! Agar karakter kura-kura menggambar lintasan segitiga dengan 3 sisi sama panjang dan sudut belok luar 120 derajat (360° ÷ 3 = 120°), kombinasi angka yang tepat untuk mengisi tanda tanya [ ? ] di dalam blok REPEAT adalah...',
     options: [
       { id: 'A', text: 'REPEAT 3 kali: [Maju 50 langkah] lalu [Putar 120 derajat]' },
       { id: 'B', text: 'REPEAT 4 kali: [Maju 50 langkah] lalu [Putar 90 derajat]' },
@@ -276,7 +321,7 @@ export const INITIAL_QUESTIONS: Question[] = [
     ],
     correctAnswer: 'A',
     explanation:
-      'Segitiga sama sisi memiliki 3 sisi dan total sudut putaran luar 360 derajat (360 : 3 = 120 derajat). Oleh karena itu, mengulang [Maju 50 langkah + Putar 120 derajat] sebanyak 3 kali membentuk segitiga yang tepat.',
+      'Segitiga sama sisi memiliki 3 sisi dan sudut belok luar 120 derajat (360° ÷ 3 = 120°). Oleh karena itu, mengulang [Maju 50 langkah + Putar 120 derajat] sebanyak 3 kali membentuk segitiga yang tepat.',
   },
 
   // --- LINGKUP MATERI 3: PENGENALAN KECERDASAN ARTIFISIAL (KA/AI) DAN ETIKA (No. 17 - 25) ---
@@ -285,16 +330,18 @@ export const INITIAL_QUESTIONS: Question[] = [
     type: 'pg',
     topic: 'Pengenalan KA/AI (Konsep Dasar)',
     difficulty: 'Mudah',
-    text: 'Kecerdasan Artifisial atau Artificial Intelligence (KA/AI) adalah teknologi komputer yang dirancang agar dapat meniru kemampuan berpikir manusia, seperti mengenali gambar, memahami suara, dan mengambil keputusan. Contoh kemampuan utama yang membedakan AI dengan mesin biasa adalah...',
+    imageUrl: svgKonsepAI,
+    imageCaption: 'Gambar 17. Diagram perbandingan cara kerja Mesin Biasa dengan Kecerdasan Artifisial (AI).',
+    text: 'Perhatikan diagram perbandingan antara Mesin Biasa dan Kecerdasan Artifisial (KA/AI) pada gambar di atas! Berdasarkan bagan tersebut, kemampuan utama yang membedakan AI dibandingkan mesin biasa adalah...',
     options: [
-      { id: 'A', text: 'AI mampu belajar mengenali pola dari data dan pengalaman yang diberikan' },
+      { id: 'A', text: 'AI mampu belajar mengenali pola dari data dan pengalaman untuk membuat prediksi' },
       { id: 'B', text: 'AI tidak membutuhkan listrik atau baterai untuk beroperasi' },
       { id: 'C', text: 'AI selalu berbentuk robot besi yang dapat berjalan seperti manusia' },
       { id: 'D', text: 'AI memiliki perasaan sedih dan gembira seperti makhluk hidup' },
     ],
     correctAnswer: 'A',
     explanation:
-      'Ciri utama Kecerdasan Artifisial (AI) adalah kemampuannya mempelajari pola dari kumpulan data (seperti gambar, suara, atau teks) untuk membuat prediksi atau keputusan, dan AI tidak selalu berbentuk fisik robot.',
+      'Sesuai diagram, mesin biasa hanya mengikuti perintah tetap, sedangkan Kecerdasan Artifisial (AI) mampu mempelajari pola dari kumpulan data (gambar, suara, teks) untuk membuat prediksi atau keputusan.',
   },
   {
     id: 18,
@@ -302,8 +349,8 @@ export const INITIAL_QUESTIONS: Question[] = [
     topic: 'Pengenalan KA/AI (Cara Kerja & Data Latih)',
     difficulty: 'Sedang',
     imageUrl: imgAiDataLatih,
-    imageCaption: 'Gambar 5. Diagram cara kerja AI belajar mengenali buah apel dan jeruk melalui proses Training Data hingga Prediksi.',
-    text: 'Perhatikan gambar cara kerja Kecerdasan Artifisial di atas! Agar komputer (AI Brain) dapat mengenali dan membedakan gambar apel baru dengan tepat pada tahap akhir, langkah awal yang harus diberikan pada tahap nomor 1 adalah...',
+    imageCaption: 'Gambar 18. Diagram cara kerja AI belajar mengenali buah apel dan jeruk melalui proses Training Data hingga Prediksi.',
+    text: 'Perhatikan gambar cara kerja Kecerdasan Artifisial di atas! Agar komputer (AI Brain) dapat mengenali dan membedakan gambar apel baru dengan tepat pada tahap nomor 3 (Prediction), langkah awal yang harus diberikan pada tahap nomor 1 adalah...',
     options: [
       { id: 'A', text: 'Memberikan banyak contoh gambar apel dan jeruk sebagai data latih (Training Data)' },
       { id: 'B', text: 'Mematikan layar komputer agar baterai tetap hemat' },
@@ -312,14 +359,16 @@ export const INITIAL_QUESTIONS: Question[] = [
     ],
     correctAnswer: 'A',
     explanation:
-      'AI belajar seperti manusia melalui banyak contoh. Pada tahap Training Data (data latih), komputer diberi ratusan atau ribuan contoh gambar berlabel (apel dan jeruk) untuk menemukan ciri khasnya sebelum bisa menebak gambar baru.',
+      'AI belajar seperti manusia melalui banyak contoh. Pada tahap 1 (Training Data), komputer diberi banyak contoh gambar berlabel apel dan jeruk agar mengenali ciri khasnya sebelum memprediksi gambar baru.',
   },
   {
     id: 19,
     type: 'pg',
     topic: 'Pengenalan KA/AI (Penerapan Sehari-hari)',
     difficulty: 'Mudah',
-    text: 'Berikut ini merupakan contoh pemanfaatan Kecerdasan Artifisial (AI) yang sering dijumpai siswa dalam kehidupan sehari-hari, KECUALI...',
+    imageUrl: imgAiSehariHari,
+    imageCaption: 'Gambar 19. Empat contoh penerapan AI dalam kehidupan sehari-hari: Face Unlock, Smart Speaker, Penerjemah Bahasa, dan Rekomendasi Video.',
+    text: 'Amati empat contoh pemanfaatan Kecerdasan Artifisial (AI) sehari-hari pada gambar di atas (pengenalan wajah ponsel, asisten suara pintar, penerjemah bahasa otomatis, dan rekomendasi video belajar)! Manakah benda atau fitur di bawah ini yang BUKAN termasuk penerapan teknologi AI?',
     options: [
       { id: 'A', text: 'Fitur membuka kunci ponsel menggunakan pengenalan wajah (Face Unlock)' },
       { id: 'B', text: 'Aplikasi penerjemah bahasa otomatis dari suara ke teks' },
@@ -328,71 +377,79 @@ export const INITIAL_QUESTIONS: Question[] = [
     ],
     correctAnswer: 'D',
     explanation:
-      'Pengenalan wajah, penerjemah suara otomatis, dan sistem rekomendasi video menggunakan teknologi AI. Penggaris kayu adalah alat ukur manual biasa tanpa teknologi komputer maupun AI.',
+      'Keempat fitur pada gambar (Face Unlock, Smart Speaker, Penerjemah Bahasa, dan Rekomendasi Video) memanfaatkan AI. Penggaris kayu adalah alat ukur manual biasa tanpa teknologi komputer maupun AI.',
   },
   {
     id: 20,
     type: 'pg',
     topic: 'Pengenalan KA/AI (Perbedaan Mesin Biasa & AI)',
     difficulty: 'Sedang',
-    text: 'Di rumah ada dua alat: (1) Lampu teras yang otomatis menyala pukul 18.00 karena pengatur waktu (timer), dan (2) Kamera pintar yang dapat membedakan apakah yang lewat di halaman adalah kucing atau orang lalu mengirim pesan peringatan. Manakah pernyataan yang paling tepat mengenai kedua alat tersebut?',
+    imageUrl: svgTimerVsAI,
+    imageCaption: 'Gambar 20. Perbandingan cara kerja (1) Lampu Teras Timer dan (2) Kamera Pintar AI.',
+    text: 'Perhatikan diagram perbandingan dua alat otomatis di rumah pada gambar di atas! Alat (1) adalah Lampu Teras Timer yang menyala pukul 18.00, sedangkan Alat (2) adalah Kamera Pintar AI yang bisa membedakan kucing dan orang. Manakah pernyataan yang paling tepat mengenai perbedaan keduanya?',
     options: [
-      { id: 'A', text: 'Keduanya merupakan sistem AI karena menggunakan tenaga listrik' },
-      { id: 'B', text: 'Kamera pintar menggunakan AI untuk mengenali objek, sedangkan lampu timer hanya menjalankan aturan waktu tetap' },
+      { id: 'A', text: 'Keduanya merupakan sistem AI karena sama-sama menggunakan tenaga listrik' },
+      { id: 'B', text: 'Kamera pintar menggunakan AI untuk mengenali pola objek, sedangkan lampu timer hanya menjalankan aturan waktu tetap' },
       { id: 'C', text: 'Lampu timer lebih cerdas daripada kamera pintar karena menyala tepat waktu' },
-      { id: 'D', text: 'Kamera pintar tidak membutuhkan data atau program untuk mengenali objek' },
+      { id: 'D', text: 'Kamera pintar tidak membutuhkan data latih atau program untuk mengenali objek' },
     ],
     correctAnswer: 'B',
     explanation:
-      'Alat dengan timer hanya mengikuti aturan kaku (jika jam 18.00 maka nyala). Sebaliknya, kamera pintar menggunakan AI (penglihatan komputer) yang dilatih mengenali pola visual untuk membedakan manusia, hewan, atau benda.',
+      'Lampu timer hanya mengikuti aturan waktu tetap tanpa mengenali objek sekitar. Sebaliknya, kamera pintar menggunakan AI (penglihatan komputer) yang dilatih mengenali pola gambar untuk membedakan kucing dan orang.',
   },
   {
     id: 21,
     type: 'pg',
     topic: 'Pengenalan KA/AI (Kualitas Data Latih)',
     difficulty: 'Sukar',
-    text: 'Sebuah tim pelajar melatih program AI pengenal sampah agar bisa memisahkan sampah plastik dan daun kering. Namun, mereka hanya memasukkan 500 foto botol air mineral bening sebagai contoh sampah plastik, tanpa memasukkan foto kantong kresek atau gelas plastik berwarna. Akibat yang paling mungkin terjadi saat AI tersebut diuji adalah...',
+    imageUrl: svgKualitasDataLatih,
+    imageCaption: 'Gambar 21. Diagram dampak data latih yang kurang beragam pada AI pemilah sampah plastik.',
+    text: 'Amati diagram kasus AI pemilah sampah di atas! Tim pelajar hanya memasukkan 500 foto botol bening sebagai data latih tanpa memasukkan foto kantong kresek atau gelas plastik berwarna. Berdasarkan diagram saat AI diuji, apa akibat jika data latih yang diberikan kurang beragam?',
     options: [
       { id: 'A', text: 'AI akan tetap 100% sempurna mengenali semua jenis plastik di dunia' },
-      { id: 'B', text: 'AI kesulitan mengenali kantong kresek dan gelas plastik berwarna karena data latihnya kurang beragam' },
+      { id: 'B', text: 'AI kesulitan mengenali kantong kresek dan gelas plastik warna karena data latihnya kurang beragam' },
       { id: 'C', text: 'AI akan berubah menjadi alat pembersih lantai secara otomatis' },
-      { id: 'D', text: 'Data daun kering otomatis terhapus dari memori komputer' },
+      { id: 'D', text: 'Data botol bening otomatis terhapus dari memori komputer' },
     ],
     correctAnswer: 'B',
     explanation:
-      'Kemampuan AI sangat bergantung pada kualitas dan keberagaman data latih. Jika data latih sempit atau bias (hanya satu jenis botol bening), AI sulit mengenali variasi plastik lainnya.',
+      'Kemampuan AI sangat bergantung pada kualitas dan keberagaman data latih. Jika data latih sempit (hanya botol bening), AI bingung dan sulit mengenali variasi sampah plastik lainnya.',
   },
   {
     id: 22,
     type: 'pg',
     topic: 'Etika KA/AI (Kejujuran Akademik)',
     difficulty: 'Sedang',
-    text: 'Ibu guru memberi tugas menulis cerita pendek tentang pengalaman menjaga lingkungan sekolah. Andi menggunakan aplikasi AI untuk membuatkan seluruh isi cerita, lalu langsung menyalinnya dan mengakui bahwa cerita itu murni hasil karyanya sendiri. Sikap Andi tersebut melanggar etika penggunaan AI karena...',
+    imageUrl: svgKejujuranAI,
+    imageCaption: 'Gambar 22. Perbandingan sikap tidak etis (plagiarisme AI) dan sikap bijak serta jujur dalam menggunakan AI.',
+    text: 'Perhatikan poster perbandingan etika penggunaan AI untuk tugas sekolah di atas! Andi menyuruh AI menuliskan seluruh cerita pendek tugas sekolahnya, lalu langsung menyalin dan mengakuinya sebagai karya asli sendiri (kotak merah di kiri). Mengapa sikap Andi tersebut tidak etis?',
     options: [
-      { id: 'A', text: 'Tidak jujur dalam berkarya (plagiarisme) dan menghambat kemampuan berpikir kreatif sendiri' },
+      { id: 'A', text: 'Melanggar kejujuran akademik (plagiarisme) dan menghambat kreativitas berpikir sendiri' },
       { id: 'B', text: 'Menggunakan aplikasi AI membuat komputer sekolah cepat rusak' },
       { id: 'C', text: 'Cerita yang dibuat AI selalu tidak memiliki judul' },
       { id: 'D', text: 'Aplikasi AI hanya boleh dipakai untuk pelajaran olahraga' },
     ],
     correctAnswer: 'A',
     explanation:
-      'Secara etis, AI sebaiknya dijadikan teman diskusi atau pencari ide awal, bukan menggantikan usaha belajar siswa sepenuhnya. Menyalin mentah-mentah karya AI dan mengakuinya sebagai karya pribadi melanggar nilai kejujuran.',
+      'Sesuai diagram, AI sebaiknya digunakan untuk mencari inspirasi atau kerangka ide, bukan menyalin mentah seluruh hasil AI dan mengakuinya sebagai karya sendiri (plagiarisme).',
   },
   {
     id: 23,
     type: 'pg',
     topic: 'Etika KA/AI (Berpikir Kritis & Verifikasi Informasi)',
     difficulty: 'Sukar',
-    text: 'Saat bertanya kepada chatbot AI tentang sejarah berdirinya suatu daerah, AI memberikan jawaban yang sangat meyakinkan, tetapi ternyata terdapat kesalahan tahun peristiwa. Sikap bijak dan kritis yang seharusnya dilakukan siswa saat menerima informasi dari AI adalah...',
+    imageUrl: imgVerifikasiAi,
+    imageCaption: 'Gambar 23. Ilustrasi siswa kelas 5 melakukan CEK FAKTA jawaban chatbot AI dengan buku pelajaran dan bimbingan guru.',
+    text: 'Amati ilustrasi "CEK FAKTA!" pada gambar di atas! Saat bertanya kepada chatbot AI tentang sejarah berdirinya suatu daerah, AI memberikan jawaban yang meyakinkan namun ternyata terdapat kesalahan tahun peristiwa. Sikap bijak dan kritis seperti yang ditunjukkan siswa pada gambar adalah...',
     options: [
       { id: 'A', text: 'Langsung mempercayai dan menyebarkannya ke grup kelas karena AI tidak pernah salah' },
-      { id: 'B', text: 'Memeriksa dan membandingkan kembali kebenaran informasi dengan buku pelajaran, ensiklopedia, atau bertanya kepada guru' },
+      { id: 'B', text: 'Memeriksa dan membandingkan kembali kebenaran informasi dengan buku pelajaran, sumber resmi, atau bertanya kepada guru' },
       { id: 'C', text: 'Mengubah soal tugas agar sesuai dengan jawaban salah dari AI' },
       { id: 'D', text: 'Memarahi layar komputer hingga jawabannya berubah' },
     ],
     correctAnswer: 'B',
     explanation:
-      'AI generatif terkadang menghasilkan informasi keliru atau mengarang fakta (halusinasi AI). Oleh karena itu, pengguna wajib melakukan verifikasi (cek fakta) dari sumber tepercaya.',
+      'AI generatif terkadang menghasilkan informasi keliru (halusinasi AI). Oleh karena itu, siswa harus selalu melakukan cek fakta menggunakan buku paket resmi atau berdiskusi dengan guru seperti pada gambar.',
   },
   {
     id: 24,
@@ -400,7 +457,7 @@ export const INITIAL_QUESTIONS: Question[] = [
     topic: 'Etika KA/AI (Keamanan Data & Privasi)',
     difficulty: 'Mudah',
     imageUrl: imgEtikaAiAman,
-    imageCaption: 'Gambar 6. Siswa kelas 5 belajar menggunakan perangkat digital dengan menerapkan perlindungan data pribadi dan etika AI.',
+    imageCaption: 'Gambar 24. Siswa kelas 5 belajar menggunakan perangkat digital dengan menerapkan perlindungan data pribadi dan etika AI.',
     text: 'Perhatikan gambar tentang keamanan digital dan etika AI di atas! Tindakan yang paling tepat untuk melindungi privasi dan data pribadi saat menggunakan aplikasi AI di internet adalah...',
     options: [
       { id: 'A', text: 'Menuliskan nama lengkap, alamat rumah, nomor telepon orang tua, dan kata sandi ke dalam kolom chat AI' },
@@ -417,110 +474,17 @@ export const INITIAL_QUESTIONS: Question[] = [
     type: 'pg',
     topic: 'Etika KA/AI (Tanggung Jawab & Empati Digital)',
     difficulty: 'Sedang',
-    text: 'Saat ini tersedia aplikasi AI yang dapat mengubah foto wajah seseorang menjadi gambar kartun atau rekaman suara tiruan. Aturan etika yang wajib dipatuhi siswa ketika menggunakan aplikasi AI tersebut adalah...',
+    imageUrl: svgEtikaIzinAI,
+    imageCaption: 'Gambar 25. Poster aturan etika yang dilarang dan sikap bertanggung jawab saat memakai AI edit foto dan suara.',
+    text: 'Perhatikan diagram aturan etika penggunaan AI edit foto dan suara di atas! Saat tersedia aplikasi AI yang dapat mengubah foto wajah menjadi kartun atau meniru suara, aturan etika yang wajib dipatuhi siswa sesuai kolom biru di kanan gambar adalah...',
     options: [
       { id: 'A', text: 'Mengedit foto teman menjadi gambar aneh lalu menyebarkannya untuk bahan lelucon tanpa izin' },
-      { id: 'B', text: 'Menggunakan fitur edit gambar hanya untuk keperluan positif, berkarya kreatif, dan meminta izin jika menggunakan foto orang lain' },
+      { id: 'B', text: 'Menggunakan fitur AI hanya untuk karya kreatif yang sopan dan positif, serta meminta izin jika memakai foto orang lain' },
       { id: 'C', text: 'Membuat suara tiruan kepala sekolah untuk mengirim pengumuman palsu' },
       { id: 'D', text: 'Menjual foto teman tanpa sepengetahuannya di internet' },
     ],
     correctAnswer: 'B',
     explanation:
-      'Etika pemanfaatan AI melarang penyalahgunaan gambar atau suara orang lain untuk perundungan (bullying) atau penipuan. Kita harus menghormati izin (persetujuan) dan perasaan orang lain.',
-  },
-
-  // =========================================================================
-  // PILIHAN GANDA KOMPLEKS (3 SOAL: No. 26 - 28, masing-masing 3 opsi)
-  // =========================================================================
-  {
-    id: 26,
-    type: 'pgk',
-    topic: 'Berpikir Komputasional (Penerapan Pilar)',
-    difficulty: 'Sedang',
-    text: 'Kelas 5 akan membersihkan ruang kelas dan taman sekolah secara gotong royong sebelum lomba kebersihan. Pilihlah 2 tindakan siswa berikut yang merupakan penerapan nyata pilar Berpikir Komputasional! (Pilih lebih dari satu jawaban benar)',
-    options: [
-      { id: 'A', text: 'Membagi tugas besar menjadi kelompok menyapu lantai, mengelap kaca, dan menyiram tanaman (Dekomposisi)' },
-      { id: 'B', text: 'Membiarkan seluruh siswa bekerja tanpa rencana sehingga berebut alat kebersihan' },
-      { id: 'C', text: 'Menyusun urutan kerja: kumpulkan sampah dahulu, baru menyapu, lalu mengepel lantai (Algoritma)' },
-    ],
-    correctAnswer: ['A', 'C'],
-    explanation:
-      '• Opsi A BENAR: Memecah tugas besar menjadi sub-tugas kecil merupakan contoh Dekomposisi.\n• Opsi B SALAH: Bekerja tanpa aturan bukanlah langkah sistematis berpikir komputasional.\n• Opsi C BENAR: Menyusun urutan kerja yang logis agar hasil bersih maksimal merupakan penerapan Algoritma.',
-  },
-  {
-    id: 27,
-    type: 'pgk',
-    topic: 'Dasar Koding dan Teknologi (Pemrograman Blok Visual)',
-    difficulty: 'Sedang',
-    text: 'Ketika membuat cerita animasi interaktif menggunakan blok visual seperti Scratch atau Blockly, fungsi dan manfaat fitur pemrograman blok yang tepat adalah... (Pilih lebih dari satu jawaban benar)',
-    options: [
-      { id: 'A', text: 'Blok perulangan (Loop) membantu mengulang gerakan karakter secara otomatis tanpa menyusun blok panjang berulang-ulang' },
-      { id: 'B', text: 'Susunan blok berwarna membantu siswa menyusun alur logika urutan dan percabangan dengan mudah tanpa takut salah ketik simbol kode' },
-      { id: 'C', text: 'Pemrograman blok hanya bisa berjalan jika komputer tidak memiliki layar dan tidak ada tombol apa pun' },
-    ],
-    correctAnswer: ['A', 'B'],
-    explanation:
-      '• Opsi A BENAR: Blok perulangan (repeat/forever) mengefisienkan perintah yang berulang.\n• Opsi B BENAR: Pemrograman blok visual menggunakan bentuk puzzle berwarna untuk memudahkan pemahaman logika koding bagi pelajar SD tanpa kesalahan sintaks ketik.\n• Opsi C SALAH: Aplikasi pemrograman blok tetap membutuhkan komputer/tablet beserta perangkat input dan layar tampilan.',
-  },
-  {
-    id: 28,
-    type: 'pgk',
-    topic: 'Pengenalan KA/AI dan Etika (Sikap Bijak Pelajar)',
-    difficulty: 'Sukar',
-    text: 'Seorang pelajar kelas 5 ingin memanfaatkan teknologi Kecerdasan Artifisial (AI) secara aman, cerdas, dan beretika untuk menunjang kegiatan belajar di rumah. Pilihlah 2 sikap yang benar! (Pilih lebih dari satu jawaban benar)',
-    options: [
-      { id: 'A', text: 'Memasukkan alamat lengkap rumah dan kata sandi akun sekolah agar AI mengenalinya' },
-      { id: 'B', text: 'Menggunakan AI untuk membantu menjelaskan materi yang sulit dipahami, lalu mengerjakan latihan dengan pemahaman sendiri' },
-      { id: 'C', text: 'Mengecek ulang kebenaran fakta atau jawaban dari AI melalui buku paket resmi atau diskusi dengan guru' },
-    ],
-    correctAnswer: ['B', 'C'],
-    explanation:
-      '• Opsi A SALAH: Membagikan data pribadi sensitif dan kata sandi ke AI melanggar keamanan privasi.\n• Opsi B BENAR: Memanfaatkan AI sebagai tutor pendamping belajar melatih kemandirian dan kejujuran akademik.\n• Opsi C BENAR: Memeriksa ulang jawaban AI menghindari kesalahan informasi atau hoaks.',
-  },
-
-  // =========================================================================
-  // PILIHAN GANDA KOMPLEKS KATEGORI / BENAR-SALAH (2 SOAL: No. 29 - 30, 2 pernyataan)
-  // =========================================================================
-  {
-    id: 29,
-    type: 'pgk_kategori',
-    topic: 'Berpikir Komputasional (Abstraksi & Algoritma)',
-    difficulty: 'Sedang',
-    text: 'Bacalah dua pernyataan mengenai konsep Berpikir Komputasional berikut ini, kemudian tentukan apakah masing-masing pernyataan bernilai BENAR atau SALAH!',
-    statements: [
-      {
-        id: 's1',
-        text: 'Dalam menyusun algoritma, urutan langkah boleh dibalik sesuka hati meskipun hasil akhirnya menjadi kacau atau gagal.',
-        correctAnswer: false,
-      },
-      {
-        id: 's2',
-        text: 'Teknik abstraksi membantu siswa fokus pada informasi penting dari suatu masalah dan mengabaikan hal-hal yang tidak relevan.',
-        correctAnswer: true,
-      },
-    ],
-    explanation:
-      '• Pernyataan 1 SALAH: Algoritma menuntut urutan langkah yang logis dan tepat; jika urutannya salah (misalnya memakai sepatu sebelum memakai kaus kaki), tujuannya tidak tercapai dengan benar.\n• Pernyataan 2 BENAR: Abstraksi memang bertujuan menyaring inti masalah yang relevan dan mengabaikan detail yang tidak penting.',
-  },
-  {
-    id: 30,
-    type: 'pgk_kategori',
-    topic: 'Dasar Koding dan Teknologi (Logika Kondisi & Perangkat)',
-    difficulty: 'Sukar',
-    text: 'Perhatikan dua pernyataan mengenai Dasar Koding dan Teknologi di bawah ini! Tentukan nilai kebenaran (BENAR atau SALAH) untuk masing-masing pernyataan!',
-    statements: [
-      {
-        id: 's1',
-        text: 'Blok kondisi "Jika menyentuh warna merah, maka kembali ke titik awal" pada gim Scratch merupakan contoh penerapan percabangan (If-Then).',
-        correctAnswer: true,
-      },
-      {
-        id: 's2',
-        text: 'Proses memperbaiki kesalahan pada susunan blok koding agar animasi berjalan sesuai rencana disebut dengan istilah instalasi hardware.',
-        correctAnswer: false,
-      },
-    ],
-    explanation:
-      '• Pernyataan 1 BENAR: Struktur "Jika [syarat terpenuhi], maka [jalankan aksi]" merupakan bentuk percabangan logika (If-Then) dalam koding.\n• Pernyataan 2 SALAH: Proses menemukan dan memperbaiki kesalahan (bug) pada kode program disebut debugging, bukan instalasi hardware.',
+      'Etika pemanfaatan AI melarang penyalahgunaan gambar atau suara orang lain untuk mengejek atau menipu. Siswa wajib meminta izin terlebih dahulu dan berkarya secara positif serta sopan.',
   },
 ];
